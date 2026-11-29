@@ -7,12 +7,9 @@ export default function Home() {
       <p>Обзорная работа по Next.js</p>
       <nav style={{ marginTop: "20px" }}>
         <ul style={{ listStyle: "none", padding: 0 }}>
-          <li>
-            <Link href="/about">О приложении</Link>
-          </li>
-          <li>
-            <Link href="/cars">Автопарк</Link>
-          </li>
+          <li><Link href="/about">О приложении</Link></li>
+          <li><Link href="/cars">Автопарк</Link></li>
+          <li><Link href="/contacts">Контакты</Link></li>
         </ul>
       </nav>
     </main>
